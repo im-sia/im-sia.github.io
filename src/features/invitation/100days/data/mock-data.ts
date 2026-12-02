@@ -19,9 +19,12 @@ export const mockInvitation: InvitationContent = {
   },
   profile: {
     heading: "아기 소개",
-    name: "별이",
-    image: { alt: "아기 소개 사진 자리" },
-    description: "눈을 맞추면 방긋 웃는 아기입니다.",
+    name: "최시아",
+    image: {
+      src: "/100days/images/profile-polaroid.svg",
+      alt: "엄마 아빠의 손가락을 양손으로 꼭 잡은 시아",
+    },
+    description: "저는 엄마아빠 껌딱지\n최시아에요~~~",
   },
   growthTimeline: {
     heading: "성장 기록",

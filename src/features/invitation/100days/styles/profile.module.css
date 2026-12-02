@@ -1,0 +1,126 @@
+.profile {
+  --profile-paper: #f8dfde;
+  position: relative;
+  z-index: 1;
+  padding-block: var(--section-padding-block);
+  padding-inline: var(--section-padding-inline);
+  background: var(--grain) var(--profile-paper);
+  text-align: center;
+}
+
+.profile::before, .profile::after {
+  position: absolute;
+  inset-inline: 0;
+  height: 1.125rem;
+  background: var(--grain) var(--profile-paper);
+  mask: url("/100days/textures/profile-paper-edge.svg") center / 100% 100%;
+  pointer-events: none;
+  content: "";
+}
+
+.profile::before { top: -1rem; }
+.profile::after { bottom: -1rem; transform: scale(-1, -1); }
+
+.spread {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  place-items: center;
+  gap: 2rem;
+}
+
+.polaroid {
+  position: relative;
+  grid-area: 1 / 2;
+  width: min(86%, 15rem);
+  margin: 0;
+  rotate: 7deg;
+  transform-origin: 50% 15%;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(2px 5px 4px #654a3442);
+}
+
+.polaroid::before {
+  position: absolute;
+  inset: -.45rem 29% auto 23%;
+  z-index: 1;
+  height: clamp(1.1rem, 4.2vw, 1.6rem);
+  background: var(--grain), repeating-linear-gradient(48deg, transparent 0 6px, #fff5 6px 8px), #f7d477dc;
+  clip-path: polygon(1% 4%, 28% 1%, 72% 5%, 99% 0, 97% 28%, 100% 55%, 98% 76%, 100% 97%, 61% 94%, 30% 100%, 0 94%, 2% 68%, 0 35%);
+  rotate: -5deg;
+  content: "";
+}
+
+.clip {
+  position: absolute;
+  inset: -5% 10% auto auto;
+  z-index: 2;
+  width: clamp(1.7rem, 5vw, 2.25rem);
+  height: auto;
+  rotate: 14deg;
+  transform-origin: 50% 18%;
+}
+
+.memo {
+  position: relative;
+  grid-area: 1 / 1;
+  width: min(100%, 19rem);
+  padding: 2.25rem clamp(1.1rem, 4vw, 2rem) 2.6rem;
+  rotate: -4deg;
+  filter: drop-shadow(1px 4px 3px #573b2d30);
+}
+
+.memo::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--grain), repeating-linear-gradient(transparent 0 25px, #dcae844f 25px 26px) var(--white);
+  clip-path: polygon(1% 4%, 8% 2%, 17% 3%, 23% 0, 37% 2%, 46% 1%, 59% 3%, 64% 0, 76% 2%, 87% 1%, 98% 3%, 100% 15%, 98% 35%, 99% 47%, 97% 60%, 100% 77%, 98% 93%, 93% 98%, 79% 96%, 71% 99%, 60% 97%, 48% 100%, 38% 98%, 24% 99%, 12% 97%, 3% 99%, 1% 89%, 2% 75%, 0 61%, 2% 44%, 1% 25%);
+  content: "";
+}
+
+.memo h2 {
+  margin-bottom: .45rem;
+  padding: 0;
+  background: none;
+  font-size: 1.8rem;
+}
+
+.name { font: 700 2.5rem/1 var(--hand); }
+.description { margin-top: 1.15rem; font-size: clamp(1rem, 3vw, 1.125rem); line-height: 1.65; white-space: pre-line; }
+
+.rabbit {
+  position: absolute;
+  inset: auto -.6rem -.85rem auto;
+  width: clamp(3.3rem, 11vw, 4.65rem);
+  height: auto;
+  rotate: 11deg;
+  transform-origin: 50% 75%;
+}
+
+@media (max-width: 640px) {
+  .spread { grid-template-columns: minmax(0, 1fr); gap: clamp(3.625rem, 12vw, 4.625rem); }
+  .polaroid { grid-area: 1 / 1; width: min(71%, 20rem); }
+  .memo { grid-area: 2 / 1; width: min(92%, 20rem); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .polaroid, .clip, .memo, .rabbit {
+    animation: paper-click var(--duration) steps(1, end) var(--delay) infinite;
+  }
+
+  .polaroid { --duration: 7.4s; --delay: .7s; --tilt: -.95deg; }
+  .clip { --duration: 5.9s; --delay: 1.6s; --tilt: 2.25deg; --lift: -1px; }
+  .memo { --duration: 8.1s; --delay: 2.5s; --tilt: .7deg; }
+  .rabbit { --duration: 5.3s; --delay: 3.1s; --tilt: -3deg; --lift: -2px; }
+}
+
+@keyframes paper-click {
+  0%, 70%, 91%, 100% { transform: none; }
+  74%, 86% { transform: translateY(var(--lift, 0px)) rotate(var(--tilt)); }
+  80% { transform: rotate(calc(-.65 * var(--tilt))); }
+}

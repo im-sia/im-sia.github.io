@@ -257,13 +257,6 @@
   text-underline-offset: .2em;
 }
 
-.profileSpread {
-  display: grid;
-  align-items: center;
-  justify-items: center;
-  gap: 1.5rem;
-}
-
 .footerStickers {
   display: flex;
   justify-content: center;
@@ -272,21 +265,6 @@
 }
 
 .footerStickers .sticker:nth-child(even) { rotate: 13deg; }
-
-.profile { --paper: #f8dfde; padding-block: 2.75rem 3.4rem; }
-.profileMemo {
-  position: relative;
-  width: min(100%, 21rem);
-  padding: 1.25rem 1rem 1.45rem;
-  background: var(--grain), repeating-linear-gradient(transparent 0 25px, #e9ccaa68 25px 26px) var(--white);
-  box-shadow: 1px 3px 5px #573b2d27;
-  rotate: 2deg;
-}
-
-.profileMemo .heading { margin-bottom: .45rem; background: none; padding: 0; font-size: 1.8rem; }
-.profileName { font: 700 2.5rem/1 var(--hand); }
-.profilePhoto { width: min(60%, 11rem); --tilt: -8deg; }
-.profileRabbit { position: absolute; width: 3.2rem; inset: -.7rem -.5rem auto auto; rotate: 12deg; }
 
 .eventSpread { --paper: #e3edf3; --check: #82b1d368; }
 .eventSpread .section { background: transparent; }
@@ -414,8 +392,6 @@
 .brand { margin-top: 1.2rem; font: 700 2rem/1 var(--hand); }
 
 @media (min-width: 34rem) {
-  .profileSpread { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
-  .profilePhoto { width: min(100%, 12rem); }
   .timelineList { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .timelineList > li:last-child:nth-child(odd) { width: auto; grid-column: auto; justify-self: stretch; }
   .heroNote { margin-bottom: 1.1rem; }

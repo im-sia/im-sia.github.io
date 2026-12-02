@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="88" viewBox="0 0 54 88">
+  <defs>
+    <path id="wire" d="M35 56 39 25C43 7 16 4 13 21L7 62C5 78 29 84 34 66l6-32c2-12-13-14-16-3l-5 27"/>
+    <linearGradient id="metal" x2="1" y2=".8">
+      <stop stop-color="#e9ad71"/>
+      <stop offset=".5" stop-color="#b77a54"/>
+      <stop offset="1" stop-color="#eec391"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#wire" stroke="#fffaf2" stroke-width="13"/>
+    <use href="#wire" stroke="url(#metal)" stroke-width="5"/>
+    <use href="#wire" stroke="#ffe6bd" stroke-width="1" opacity=".75"/>
+  </g>
+</svg>
