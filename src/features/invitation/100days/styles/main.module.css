@@ -134,7 +134,7 @@ main.host { margin-block-start: 0; }
     text-align: center;
   }
 
-  .cover-note h1 { font-size: clamp(1.65rem, 7.5cqw, 2.68rem); }
+  .cover-note h1 { font-size: clamp(1.85rem, 8.4cqw, 3rem); }
   .note-heart { right: 16%; width: clamp(1rem, 5cqw, 1.8rem); }
   .cover-flower-blue { top: -3cqw; left: 76%; width: 10%; }
   .cover-flower-pink { top: calc(var(--portrait-top) + 12cqw); right: 4.5%; width: 8%; }
