@@ -1,7 +1,8 @@
 .greeting {
   position: relative;
   isolation: isolate;
-  padding: 5rem clamp(1.5rem, 7vw, 2rem);
+  padding-block: var(--section-padding-block);
+  padding-inline: var(--section-padding-inline);
   background: var(--cream) var(--grain);
   text-align: center;
 }
@@ -109,8 +110,6 @@
 }
 
 @media (max-width: 640px) {
-  .greeting { padding: 4rem clamp(1.5rem, 7vw, 2rem); }
-
   .heading {
     width: clamp(10.5rem, 38vw, 14.375rem);
     margin-block: clamp(1.125rem, 4.5vw, 1.8125rem) clamp(3.625rem, 13.5vw, 5.125rem);

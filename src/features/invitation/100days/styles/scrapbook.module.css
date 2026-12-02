@@ -6,6 +6,8 @@
 }
 
 .book {
+  --section-padding-block: 5rem;
+  --section-padding-inline: clamp(1.5rem, 7vw, 2rem);
   --cream: #fff5e5;
   --butter: #ffe18a;
   --pink: #f5b5cf;
@@ -28,10 +30,15 @@
   word-break: keep-all;
 }
 
+@media (max-width: 640px) {
+  .book { --section-padding-block: 4rem; }
+}
+
 .section {
   position: relative;
   isolation: isolate;
-  padding: clamp(3.5rem, 10vw, 5.4rem) clamp(1.25rem, 6vw, 3.75rem);
+  padding-block: var(--section-padding-block);
+  padding-inline: var(--section-padding-inline);
   text-align: center;
   background-color: var(--paper, var(--cream));
   background-image: var(--grain);
@@ -284,7 +291,6 @@
 .eventSpread { --paper: #e3edf3; --check: #82b1d368; }
 .eventSpread .section { background: transparent; }
 .eventSpread .section::before { display: none; }
-.calendar { padding-bottom: 1.3rem; }
 .calendarPage {
   position: relative;
   width: min(100%, 25rem);
@@ -304,7 +310,6 @@
 .eventDay::after { position: absolute; inset: -.16rem; border: 2.5px solid #c75076; border-radius: 45% 54% 48% 52%; content: ""; rotate: -17deg; }
 .calendarStar { position: absolute; width: 2.9rem; inset: auto -.35rem -.95rem auto; rotate: 15deg; }
 .eventDetails { margin-top: 1.25rem; font-weight: 600; }
-.countdown { padding-top: .35rem; padding-bottom: 3.5rem; }
 .countdownMemo {
   width: min(100%, 22rem);
   margin: 0 auto;
@@ -399,12 +404,12 @@
 }
 .inactiveActions .paperButton:last-child { --button-paper: var(--blue); }
 
-.share { --paper: #fff0c4; padding-block: 3.35rem; }
+.share { --paper: #fff0c4; }
 .share .heading { --heading-paper: var(--pink); margin-bottom: 1.15rem; }
 .shareSticker { margin: 0 auto .7rem; width: 4.3rem; rotate: -9deg; }
 .share .paperButton { margin-top: 1rem; }
 
-.footer { --paper: var(--green); padding-block: 3rem 2rem; }
+.footer { --paper: var(--green); }
 .footerTitle { font: 700 2.4rem/1 var(--hand); margin-bottom: .55rem; }
 .brand { margin-top: 1.2rem; font: 700 2rem/1 var(--hand); }
 

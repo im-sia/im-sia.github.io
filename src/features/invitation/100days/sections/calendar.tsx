@@ -13,7 +13,7 @@ export function CalendarSection({ heading, dateTime, displayDateTime, venue }: C
   const weekCount = Math.ceil((firstWeekday + lastDay) / weekdays.length);
 
   return (
-    <section className={`${styles.section} ${styles.calendar}`}>
+    <section className={styles.section}>
       <h2 className={styles.heading}>{heading}</h2>
       <div className={styles.calendarPage}>
         <span className={styles.clip} aria-hidden="true" />
