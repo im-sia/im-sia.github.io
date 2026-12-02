@@ -1,0 +1,170 @@
+.greeting {
+  position: relative;
+  isolation: isolate;
+  padding: 5rem clamp(1.5rem, 7vw, 2rem);
+  background: var(--cream) var(--grain);
+  text-align: center;
+}
+
+.spread {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  place-items: center;
+}
+
+.heading {
+  display: table;
+  margin: .75rem auto 4.9rem;
+  padding: .28em .8em .36em;
+  color: var(--ink);
+  background: var(--grain) #f7cfda;
+  clip-path: polygon(1% 7%, 11% 2%, 25% 5%, 36% 1%, 53% 5%, 64% 0, 77% 4%, 86% 1%, 99% 5%, 97% 22%, 100% 45%, 98% 62%, 100% 91%, 88% 98%, 78% 96%, 62% 100%, 50% 96%, 38% 99%, 25% 96%, 12% 100%, 1% 94%, 2% 77%, 0 55%, 2% 32%);
+  rotate: -3deg;
+  font: 700 clamp(1.6rem, 4vw, 2.2rem)/1.1 var(--hand);
+}
+
+.letter {
+  grid-area: 1 / 2;
+  width: 100%;
+  font-size: clamp(.95rem, 2.3vw, 1.05rem);
+  line-height: 1.6;
+}
+
+.letter p { white-space: pre-line; }
+.letter p + p { margin-top: 1.15rem; }
+
+.letter .signature {
+  position: relative;
+  display: inline-block;
+  margin-top: 1.55rem;
+  padding: 0 .18em .1em;
+  font-weight: 700;
+}
+
+.signature::after {
+  position: absolute;
+  inset: auto 0 -.14em;
+  height: .24em;
+  border-radius: 54% 45% 42% 36%;
+  background: #edbe56;
+  clip-path: polygon(0 48%, 13% 33%, 28% 38%, 46% 22%, 67% 25%, 82% 14%, 97% 23%, 100% 59%, 93% 76%, 70% 69%, 52% 81%, 33% 72%, 16% 85%, 2% 77%);
+  content: "";
+}
+
+.polaroid {
+  position: relative;
+  grid-area: 1 / 1;
+  justify-self: center;
+  width: min(100%, 13.5rem);
+  margin: 0;
+  rotate: -8deg;
+  transform-origin: 50% 15%;
+}
+
+.polaroid > img:first-child {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  filter: drop-shadow(1px 4px 3px #654a3438);
+}
+
+.tape {
+  position: absolute;
+  inset: -3% auto auto 32%;
+  width: 36%;
+  height: auto;
+  rotate: 4deg;
+  transform-origin: center;
+}
+
+.hearts {
+  position: absolute;
+  z-index: 1;
+  bottom: .5rem;
+  left: max(0px, calc(25% - 8rem));
+  width: clamp(3.1rem, 9.7vw, 4.5rem);
+  height: auto;
+  rotate: -6deg;
+  pointer-events: none;
+}
+
+.cakeGroup {
+  position: absolute;
+  z-index: 1;
+  top: 30%;
+  left: calc(100% + 1.125rem);
+  rotate: 12deg;
+  transform-origin: top left;
+  width: clamp(4.25rem, 11vw, 5rem);
+  padding-top: 1.2rem;
+  pointer-events: none;
+}
+
+.cake, .rays { width: 100%; height: auto; }
+.rays { position: absolute; top: 0; left: -5%; width: 57%; }
+
+@media (641px <= width <= 768px) {
+  .heading { margin-bottom: 4.375rem; }
+}
+
+@media (max-width: 640px) {
+  .greeting { padding: 4rem clamp(1.5rem, 7vw, 2rem); }
+
+  .heading {
+    width: clamp(10.5rem, 38vw, 14.375rem);
+    margin-block: clamp(1.125rem, 4.5vw, 1.8125rem) clamp(3.625rem, 13.5vw, 5.125rem);
+    font-size: clamp(1.625rem, 5.5vw, 2.125rem);
+  }
+
+  .spread {
+    --polaroid-width: 64%;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .polaroid { width: var(--polaroid-width); }
+
+  .letter {
+    grid-area: 2 / 1;
+    margin-block: clamp(3.4375rem, 10.25vw, 4.0625rem) .25rem;
+    font-size: clamp(1rem, 4.3vw, 1.125rem);
+  }
+
+  .letter p + p { margin-top: 1.5rem; }
+
+  .letter .signature {
+    margin-top: 2rem;
+    font-size: clamp(1.0625rem, 4.5vw, 1.1875rem);
+  }
+
+  .hearts {
+    grid-area: 1 / 1 / 2 / 2;
+    left: max(0px, calc(50% - var(--polaroid-width) / 2 - 1.2rem));
+  }
+
+  .cakeGroup {
+    top: auto;
+    bottom: -1.5rem;
+    left: calc(100% + 1.5rem);
+    width: clamp(3.2rem, 13vw, 4.25rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .heading, .polaroid, .tape, .hearts, .cake, .rays {
+    animation: paper-click var(--duration) steps(1, end) var(--delay) infinite;
+  }
+
+  .heading { --duration: 7.7s; --delay: 3.3s; --tilt: 1.7deg; --lift: -1px; }
+  .polaroid { --duration: 7.1s; --delay: .5s; --tilt: .9deg; }
+  .tape { --duration: 6.1s; --delay: 1.2s; --tilt: -.65deg; }
+  .hearts { --duration: 5.3s; --delay: 1.9s; --tilt: -3deg; }
+  .cake { --duration: 5.9s; --delay: .9s; --tilt: 2.5deg; --lift: -2px; }
+  .rays { --duration: 4.7s; --delay: 2.6s; --tilt: -4deg; --lift: -1px; }
+}
+
+@keyframes paper-click {
+  0%, 70%, 91%, 100% { transform: none; }
+  74%, 86% { transform: translateY(var(--lift, 0px)) rotate(var(--tilt)); }
+  80% { transform: rotate(calc(-.65 * var(--tilt))); }
+}

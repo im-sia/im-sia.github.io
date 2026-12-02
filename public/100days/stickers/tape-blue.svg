@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="37" viewBox="0 0 100 37">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="18"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".3"/></feComponentTransfer>
+      <feComposite in2="SourceAlpha" operator="in"/>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <path d="M5 7 28 5l24 1 41-4-1 5 4 3-2 5 3 4-2 6 3 5-28 2-36-1-31 4 2-8-3-4 3-4-2-6Z" fill="#a2cfe0" opacity=".86" filter="url(#grain)"/>
+  <path d="M12 10 49 8m11 19 26-2" fill="none" stroke="#edfbff" stroke-opacity=".48" stroke-linecap="round"/>
+</svg>

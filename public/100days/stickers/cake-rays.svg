@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="52" viewBox="0 0 65 52">
+  <defs>
+    <path id="rays" d="M13 39 6 36m21-7L15 16m29 6L42 8m13 21 4-9"/>
+    <filter id="pencil">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="8"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".32"/></feComponentTransfer>
+      <feComposite in2="SourceAlpha" operator="in"/>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <use href="#rays" stroke="#fffdf4" stroke-width="12"/>
+    <use href="#rays" stroke="#edb855" stroke-width="5" filter="url(#pencil)"/>
+  </g>
+</svg>

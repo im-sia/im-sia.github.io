@@ -250,35 +250,21 @@
   text-underline-offset: .2em;
 }
 
-.letter { --heading-paper: var(--pink); }
-.letterSpread, .profileSpread {
+.profileSpread {
   display: grid;
   align-items: center;
   justify-items: center;
   gap: 1.5rem;
 }
 
-.letterPhoto { width: min(70%, 12rem); --tape: #e7a1bdad; }
-.letterBody { max-width: 21rem; }
-.letterBody p { white-space: pre-line; }
-.signature {
-  display: inline-block;
-  margin-top: .85rem;
-  padding-inline: .3rem;
-  border-bottom: 3px solid #d37894;
-  border-radius: 49%;
-  font: 700 1.5rem/1.25 var(--hand);
-  rotate: -3deg;
-}
-
-.letterStickers, .footerStickers {
+.footerStickers {
   display: flex;
   justify-content: center;
   gap: .6rem;
   margin-top: 1rem;
 }
 
-.letterStickers .sticker:nth-child(even), .footerStickers .sticker:nth-child(even) { rotate: 13deg; }
+.footerStickers .sticker:nth-child(even) { rotate: 13deg; }
 
 .profile { --paper: #f8dfde; padding-block: 2.75rem 3.4rem; }
 .profileMemo {
@@ -423,8 +409,8 @@
 .brand { margin-top: 1.2rem; font: 700 2rem/1 var(--hand); }
 
 @media (min-width: 34rem) {
-  .letterSpread, .profileSpread { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
-  .letterPhoto, .profilePhoto { width: min(100%, 12rem); }
+  .profileSpread { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+  .profilePhoto { width: min(100%, 12rem); }
   .timelineList { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .timelineList > li:last-child:nth-child(odd) { width: auto; grid-column: auto; justify-self: stretch; }
   .heroNote { margin-bottom: 1.1rem; }

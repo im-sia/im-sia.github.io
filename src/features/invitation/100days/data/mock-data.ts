@@ -10,9 +10,12 @@ export const mockInvitation: InvitationContent = {
   },
   greeting: {
     heading: "초대합니다",
-    message: "별이와 함께한 백 번째 날을 축하하려 합니다.\n함께해 주시면 기쁘겠습니다.",
-    image: { alt: "초대 인사 사진 자리" },
-    signature: "별이 엄마 아빠 드림",
+    message: "작고 소중한 시아가\n어느새 백일을 맞이했어요.\n\n시아의 첫 백일을\n함께 축하해 주시고,\n따뜻한 마음으로 자리를 빛내주세요. ♡",
+    image: {
+      src: "/100days/images/greeting-polaroid.svg",
+      alt: "숫자 50 풍선 앞에 앉아 있는 아기 시아",
+    },
+    signature: "시아 엄마 아빠 드림",
   },
   profile: {
     heading: "아기 소개",

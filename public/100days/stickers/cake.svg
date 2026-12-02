@@ -1,3 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
-  <g fill="none" stroke="#67493a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path fill="#efabc6" d="M15 39h43l3 23H11Z"/><path fill="#fff5e5" d="M15 38c2-10 40-11 44 0v7q-6 7-13-1-6 8-12 0-7 8-13 0-4 5-8 0Z"/><path fill="#bdd8f4" d="M33 20h7v13h-7Z"/><path fill="#ffe18a" d="M37 8q10 8 0 12-8-3 0-12ZM8 62h55l-4 5H13Z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="112" viewBox="0 0 116 112">
+  <defs>
+    <path id="plate" d="M14 84C9 89 8 95 13 99 24 109 91 110 103 98 109 92 102 86 97 84Z"/>
+    <path id="cake" d="M19 57C22 43 87 42 96 55L100 85C98 97 28 100 16 87Z"/>
+    <path id="frosting" d="M18 59C16 45 32 40 53 39 77 37 96 44 97 56 97 63 91 67 85 65 80 62 77 63 74 69 71 75 63 75 59 69 54 61 51 63 45 70 40 75 33 75 30 68 28 64 24 66 20 64Z"/>
+    <path id="candle" d="M52 47 51 27Q56 23 63 26L64 46Q60 51 52 47Z"/>
+    <path id="flame" d="M55 27C47 25 47 18 51 13 54 10 56 6 56 5 62 8 67 16 65 21 64 26 60 28 55 27Z"/>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".73" numOctaves="3" seed="16"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".33"/></feComponentTransfer>
+      <feComposite in2="SourceAlpha" operator="in"/>
+      <feBlend in2="SourceGraphic" mode="soft-light"/>
+    </filter>
+    <linearGradient id="sponge" x2=".15" y2="1">
+      <stop stop-color="#fbd1d7"/>
+      <stop offset="1" stop-color="#ed9baa"/>
+    </linearGradient>
+  </defs>
+  <g fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round">
+    <use href="#plate"/><use href="#cake"/><use href="#frosting"/><use href="#candle"/><use href="#flame"/>
+  </g>
+  <g filter="url(#grain)" stroke-linecap="round">
+    <use href="#plate" fill="#f2c261"/>
+    <path d="M18 96q33 13 79-1" fill="none" stroke="#ffe49c" stroke-width="2.3"/>
+    <use href="#cake" fill="url(#sponge)"/>
+    <path d="M23 81q30 16 71-2l1 5q-35 15-73 2Z" fill="#fbced3" opacity=".81"/>
+    <use href="#frosting" fill="#fff0d6"/>
+    <path d="M29 54q22-14 48-5" fill="none" stroke="#fff9ec" stroke-width="4" opacity=".85"/>
+    <path d="m36 53 4 2m29 0 3-3m9 7 4 1m-32-10 3-1" fill="none" stroke="#ee9fa8" stroke-width="2.8" opacity=".81"/>
+    <use href="#candle" fill="#f3a7b4"/>
+    <path d="m53 33 9-3m-9 10 9-3m-9 10 9-3" fill="none" stroke="#fff1e1" stroke-width="2.7"/>
+    <use href="#flame" fill="#f7c64c"/>
+    <path d="M56 23q-5-1-2-6l3-5q7 11-1 11Z" fill="#ffe797"/>
+  </g>
 </svg>
