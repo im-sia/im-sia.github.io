@@ -1,10 +1,23 @@
+import { Polaroid } from "../components/polaroid";
+import { Sticker } from "../components/sticker";
+import styles from "../styles/scrapbook.module.css";
 import type { InvitationContent } from "../types/invitation";
 
-export function GreetingSection({ heading, message }: InvitationContent["greeting"]) {
+export function GreetingSection({ heading, message, image, signature }: InvitationContent["greeting"]) {
   return (
-    <section className="space-y-2">
-      <h2 className="text-lg font-semibold">{heading}</h2>
-      <p className="whitespace-pre-line">{message}</p>
+    <section id="greeting" className={`${styles.section} ${styles.letter}`}>
+      <h2 className={styles.heading}>{heading}</h2>
+      <div className={styles.letterSpread}>
+        <Polaroid image={image} placeholder="heart" className={styles.letterPhoto} />
+        <div className={styles.letterBody}>
+          <p>{message}</p>
+          <span className={styles.signature}>{signature}</span>
+          <div className={styles.letterStickers}>
+            <Sticker name="heart" />
+            <Sticker name="cake" />
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

@@ -5,6 +5,7 @@ export type InvitationImage = {
 
 export type GrowthMilestone = {
   date: string;
+  label: string;
   title: string;
   description: string;
   image?: InvitationImage;
@@ -14,15 +15,20 @@ export type InvitationContent = {
   main: {
     title: string;
     subtitle: string;
+    coverTitle: [string, string];
+    scrollLabel: string;
     image: InvitationImage;
   };
   greeting: {
     heading: string;
     message: string;
+    image: InvitationImage;
+    signature: string;
   };
   profile: {
     heading: string;
     name: string;
+    image: InvitationImage;
     description: string;
   };
   growthTimeline: {
@@ -57,5 +63,6 @@ export type InvitationContent = {
   footer: {
     heading: string;
     message: string;
+    brand: string;
   };
 };

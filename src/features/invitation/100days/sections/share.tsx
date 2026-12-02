@@ -1,11 +1,15 @@
+import { Sticker } from "../components/sticker";
+import styles from "../styles/scrapbook.module.css";
 import type { InvitationContent } from "../types/invitation";
 
 export function ShareSection({ heading, title, description }: InvitationContent["share"]) {
   return (
-    <section className="space-y-2">
-      <h2 className="text-lg font-semibold">{heading}</h2>
-      <p className="font-medium">{title}</p>
+    <section className={`${styles.section} ${styles.share}`}>
+      <Sticker name="envelope" className={styles.shareSticker} />
+      <h2 className={styles.heading}>{heading}</h2>
+      <p className="font-semibold">{title}</p>
       <p>{description}</p>
+      <button type="button" disabled className={styles.paperButton}>공유 준비 중</button>
     </section>
   );
 }
