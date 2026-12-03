@@ -11,7 +11,7 @@ export function ShareSection({ heading, message }: InvitationContent["share"]) {
 
   return (
     <section id="share" className={`${scrapbook.section} ${styles.share}`} aria-labelledby="share-heading">
-      <h2 id="share-heading" className={`${scrapbook.heading} ${styles.heading}`}>{heading}</h2>
+      <h2 id="share-heading" className={`${scrapbook.heading} ${scrapbook.sectionTitle} ${styles.heading}`}>{heading}</h2>
       <div className={styles.spread}>
         <figure className={styles.photo}>
           <Image src={image.path} alt={image.alt} width={image.width} height={image.height} />

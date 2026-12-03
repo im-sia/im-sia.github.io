@@ -7,7 +7,7 @@ import type { InvitationContent } from "../types/invitation";
 export function GrowthTimelineSection({ heading, milestones }: InvitationContent["growthTimeline"]) {
   return (
     <section id="growth" className={`${scrapbook.section} ${styles.timeline}`} aria-labelledby="growth-heading">
-      <h2 id="growth-heading" className={`${scrapbook.heading} ${styles.heading}`}>{heading}</h2>
+      <h2 id="growth-heading" className={`${scrapbook.heading} ${scrapbook.sectionTitle} ${styles.heading}`}>{heading}</h2>
       <ol className={styles.list}>
         {milestones.map(({ date, label, title, description, image }) => (
           <li key={label}>

@@ -15,7 +15,7 @@ export function ProfileSection({ heading, name, description, image }: Invitation
         )}
 
         <div className={styles.memo}>
-          <h2 id="profile-heading" className={scrapbook.heading}>{heading}</h2>
+          <h2 id="profile-heading" className={`${scrapbook.heading} ${scrapbook.sectionTitle}`}>{heading}</h2>
           <p className={styles.name}>{name}</p>
           <p className={styles.description}>{description}</p>
           <Image className={styles.rabbit} src="/100days/stickers/profile-rabbit.svg" width={100} height={110} alt="" unoptimized />

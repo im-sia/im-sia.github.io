@@ -8,7 +8,7 @@
   mask: url("/100days/textures/profile-paper-edge.svg") center / 100% 100%;
 }
 
-.share .heading { margin-bottom: clamp(2.6rem, 8vw, 3.6rem); }
+.share .heading { margin-bottom: var(--title-gap); }
 
 .spread {
   display: grid;
@@ -51,7 +51,7 @@
   content: "";
 }
 
-.note p { white-space: pre-line; font-size: clamp(1rem, 3vw, 1.125rem); line-height: 1.65; }
+.note p { white-space: pre-line; font-size: var(--body-font-size); line-height: var(--body-line-height); }
 .actions { display: grid; gap: .65rem; margin-top: 1.4rem; }
 .actions button {
   min-height: 2.75rem;
@@ -60,14 +60,15 @@
   border-radius: .55rem .7rem .6rem .5rem;
   background: var(--grain) #fff9ea;
   color: var(--ink);
-  font-size: .9rem;
+  font-size: var(--button-font-size);
+  line-height: var(--button-line-height);
   font-weight: 700;
   cursor: pointer;
 }
 .actions button:first-child { background-color: #ffe39b; }
 .actions button:hover { border-color: var(--ink); }
 .actions button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-.feedback { min-height: 1.5em; margin-top: .45rem; color: #67493a; font-size: .85rem; }
+.feedback { min-height: 1.5em; margin-top: .45rem; color: #67493a; font-size: var(--caption-font-size); line-height: var(--caption-line-height); }
 .manualLink { width: 100%; padding: .45rem; border: 1px solid #bc847d; background: var(--white); font-size: .875rem; }
 
 @media (max-width: 640px) {

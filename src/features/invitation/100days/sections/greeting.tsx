@@ -1,5 +1,6 @@
 import Image from "next/image";
 import styles from "../styles/greeting.module.css";
+import scrapbook from "../styles/scrapbook.module.css";
 import type { InvitationContent } from "../types/invitation";
 
 const stickers = "/100days/stickers";
@@ -7,7 +8,7 @@ const stickers = "/100days/stickers";
 export function GreetingSection({ heading, message, image, signature }: InvitationContent["greeting"]) {
   return (
     <section id="greeting" className={styles.greeting} aria-labelledby="greeting-heading">
-      <h2 id="greeting-heading" className={styles.heading}>{heading}</h2>
+      <h2 id="greeting-heading" className={`${scrapbook.sectionTitle} ${styles.heading}`}>{heading}</h2>
       <div className={styles.spread}>
         {image.src && (
           <figure className={styles.polaroid}>

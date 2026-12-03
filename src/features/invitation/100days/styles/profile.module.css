@@ -85,13 +85,11 @@
 
 .memo h2 {
   margin-bottom: .45rem;
-  padding: 0;
-  background: none;
-  font-size: 1.8rem;
+  --heading-paper: var(--cream);
 }
 
 .name { font: 700 2.5rem/1 var(--hand); }
-.description { margin-top: 1.15rem; font-size: clamp(1rem, 3vw, 1.125rem); line-height: 1.65; white-space: pre-line; }
+.description { margin-top: 1.15rem; font-size: var(--body-font-size); line-height: var(--body-line-height); white-space: pre-line; }
 
 .rabbit {
   position: absolute;

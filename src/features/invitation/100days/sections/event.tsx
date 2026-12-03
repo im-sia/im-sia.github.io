@@ -69,7 +69,7 @@ export function EventSection({ eventDate, hundredDaysDate, time, venue, address 
 
   return (
     <section id="event" className={`${styles.event} ${scrapbook.gingham}`} aria-labelledby="event-heading">
-      <h2 id="event-heading" className={styles.heading}>행사 일시 및 장소</h2>
+      <h2 id="event-heading" className={`${scrapbook.sectionTitle} ${styles.heading}`}>행사 일시 및 장소</h2>
       <div className={styles.spread}>
         <EventCalendar date={eventDate} displayDate={displayDate} />
         <div className={styles.information}>

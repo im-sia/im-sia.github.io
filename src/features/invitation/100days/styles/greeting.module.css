@@ -15,30 +15,27 @@
 }
 
 .heading {
-  display: table;
   margin: .75rem auto 4.9rem;
-  padding: .28em .8em .36em;
-  color: var(--ink);
   background: var(--grain) #f7cfda;
   clip-path: polygon(1% 7%, 11% 2%, 25% 5%, 36% 1%, 53% 5%, 64% 0, 77% 4%, 86% 1%, 99% 5%, 97% 22%, 100% 45%, 98% 62%, 100% 91%, 88% 98%, 78% 96%, 62% 100%, 50% 96%, 38% 99%, 25% 96%, 12% 100%, 1% 94%, 2% 77%, 0 55%, 2% 32%);
   rotate: -3deg;
-  font: 700 clamp(1.6rem, 4vw, 2.2rem)/1.1 var(--hand);
 }
 
 .letter {
   grid-area: 1 / 2;
   width: 100%;
-  font-size: clamp(.95rem, 2.3vw, 1.05rem);
-  line-height: 1.6;
+  font-size: var(--body-font-size);
+  line-height: var(--body-line-height);
 }
 
 .letter p { white-space: pre-line; }
-.letter p + p { margin-top: 1.15rem; }
+.letter p + p { margin-top: var(--paragraph-gap); }
 
 .letter .signature {
   position: relative;
   display: inline-block;
-  margin-top: 1.55rem;
+  margin-top: 2rem;
+  font-size: var(--signature-font-size);
   padding: 0 .18em .1em;
   font-weight: 700;
 }
@@ -111,9 +108,7 @@
 
 @media (max-width: 640px) {
   .heading {
-    width: clamp(10.5rem, 38vw, 14.375rem);
     margin-block: clamp(1.125rem, 4.5vw, 1.8125rem) clamp(3.625rem, 13.5vw, 5.125rem);
-    font-size: clamp(1.625rem, 5.5vw, 2.125rem);
   }
 
   .spread {
@@ -126,14 +121,6 @@
   .letter {
     grid-area: 2 / 1;
     margin-block: clamp(3.4375rem, 10.25vw, 4.0625rem) .25rem;
-    font-size: clamp(1rem, 4.3vw, 1.125rem);
-  }
-
-  .letter p + p { margin-top: 1.5rem; }
-
-  .letter .signature {
-    margin-top: 2rem;
-    font-size: clamp(1.0625rem, 4.5vw, 1.1875rem);
   }
 
   .hearts {

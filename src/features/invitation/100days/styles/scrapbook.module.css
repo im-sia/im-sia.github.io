@@ -7,6 +7,15 @@
 
 .book {
   --section-padding-block: 5rem;
+  --body-font-size: clamp(1rem, 3vw, 1.125rem);
+  --body-line-height: 1.65;
+  --paragraph-gap: 1.5rem;
+  --signature-font-size: clamp(1.0625rem, 3.3vw, 1.1875rem);
+  --caption-font-size: .875rem;
+  --caption-line-height: 1.55;
+  --button-font-size: .875rem;
+  --button-line-height: 1.5;
+  --title-gap: clamp(3rem, 8vw, 3.5rem);
   --section-padding-inline: clamp(1.5rem, 7vw, 2rem);
   --cream: #fff5e5;
   --butter: #ffe18a;
@@ -63,6 +72,17 @@
   clip-path: polygon(1% 8%, 10% 4%, 19% 8%, 29% 0, 38% 5%, 48% 1%, 58% 7%, 69% 2%, 81% 6%, 90% 0, 99% 7%, 97% 28%, 100% 52%, 98% 72%, 100% 94%, 89% 98%, 79% 94%, 68% 100%, 56% 96%, 44% 99%, 33% 94%, 22% 99%, 11% 93%, 0 97%, 2% 73%, 0 45%);
   font: 700 clamp(2rem, 7.4vw, 3rem)/1.08 var(--hand);
   rotate: -3deg;
+}
+
+.sectionTitle {
+  display: table;
+  width: fit-content;
+  max-width: 100%;
+  padding: .28em .7em .36em;
+  color: var(--ink);
+  font: 700 clamp(1.75rem, 5.5vw, 2.2rem)/1.1 var(--hand);
+  letter-spacing: normal;
+  text-align: center;
 }
 
 .sticker {

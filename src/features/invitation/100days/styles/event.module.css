@@ -21,13 +21,10 @@
 }
 
 .heading {
-  display: table;
-  margin: 0 auto clamp(2.75rem, 7vw, 3.75rem);
-  padding: .28em .7em .36em;
+  margin: 0 auto var(--title-gap);
   background: var(--grain) #ffebad;
   clip-path: polygon(1% 8%, 12% 3%, 22% 5%, 36% 0, 48% 4%, 61% 1%, 74% 5%, 87% 1%, 99% 5%, 97% 26%, 100% 49%, 98% 67%, 100% 91%, 89% 98%, 75% 96%, 63% 100%, 50% 96%, 39% 99%, 23% 97%, 12% 100%, 1% 94%, 3% 71%, 0 48%, 2% 25%);
   rotate: -3deg;
-  font: 700 clamp(1.625rem, 5.5vw, 2.2rem)/1.1 var(--hand);
 }
 
 .spread {
@@ -125,7 +122,8 @@
   border-radius: 99px;
   background: #fff9f5bb;
   color: #342724;
-  font-size: clamp(.8125rem, 1.9vw, .86rem);
+  font-size: var(--button-font-size);
+  line-height: var(--button-line-height);
   font-weight: 700;
 }
 
@@ -139,7 +137,7 @@
 
 .countdown strong { color: #9e365a; }
 
-.hundredDaysNote { margin-top: .4rem; font-size: .875rem; line-height: 1.55; }
+.hundredDaysNote { margin-top: .4rem; font-size: var(--caption-font-size); line-height: var(--caption-line-height); }
 
 @media (max-width: 640px) {
   .spread { width: min(100%, 24rem); margin-inline: auto; grid-template-columns: minmax(0, 1fr); gap: 2rem; }

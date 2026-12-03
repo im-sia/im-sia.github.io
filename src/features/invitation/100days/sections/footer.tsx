@@ -7,7 +7,7 @@ import type { InvitationContent } from "../types/invitation";
 export function FooterSection({ heading, message, signature }: InvitationContent["footer"]) {
   return (
     <footer id="footer" className={`${scrapbook.section} ${styles.footer}`} aria-labelledby="footer-heading">
-      <h2 id="footer-heading" className={`${scrapbook.heading} ${styles.heading}`}>{heading}</h2>
+      <h2 id="footer-heading" className={`${scrapbook.heading} ${scrapbook.sectionTitle} ${styles.heading}`}>{heading}</h2>
       <div className={styles.letter}>
         {message.split("\n\n").map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         <p className={styles.signature}>{signature}</p>
