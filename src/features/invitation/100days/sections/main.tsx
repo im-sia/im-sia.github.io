@@ -4,9 +4,6 @@ import styles from "../styles/main.module.css";
 import type { InvitationContent } from "../types/invitation";
 
 export type MainProps = Omit<InvitationContent["main"], "coverTitle"> & {
-  event: Pick<InvitationContent["calendar"], "dateTime" | "displayDateTime">;
-  venue?: string;
-  address?: string;
   closingLines: [string, string];
 };
 

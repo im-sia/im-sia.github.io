@@ -39,14 +39,12 @@ export type InvitationContent = {
     heading: string;
     images: InvitationImage[];
   };
-  calendar: {
-    heading: string;
-    dateTime: string;
-    displayDateTime: string;
-  };
-  countdown: {
-    heading: string;
-    message: string;
+  event: {
+    eventDate: string;
+    hundredDaysDate: string;
+    time?: string;
+    venue?: string;
+    address?: string;
   };
   location: {
     heading: string;

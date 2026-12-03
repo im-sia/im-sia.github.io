@@ -1,0 +1,163 @@
+.event {
+  --paper: #e0edfa;
+  --check: #8badde40;
+  position: relative;
+  padding-block: var(--section-padding-block);
+  padding-inline: var(--section-padding-inline);
+  text-align: center;
+}
+
+.event::after {
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 -.95rem;
+  height: 2rem;
+  background: var(--grain), linear-gradient(90deg, var(--check) 50%, transparent 50%), linear-gradient(var(--check) 50%, transparent 50%) var(--paper);
+  background-size: auto, 24px 24px, 24px 24px;
+  mask: url("/100days/textures/profile-paper-edge.svg") center / 100% 100%;
+  transform: scale(-1, -1);
+  pointer-events: none;
+  content: "";
+}
+
+.heading {
+  display: table;
+  margin: 0 auto clamp(2.75rem, 7vw, 3.75rem);
+  padding: .28em .7em .36em;
+  background: var(--grain) #ffebad;
+  clip-path: polygon(1% 8%, 12% 3%, 22% 5%, 36% 0, 48% 4%, 61% 1%, 74% 5%, 87% 1%, 99% 5%, 97% 26%, 100% 49%, 98% 67%, 100% 91%, 89% 98%, 75% 96%, 63% 100%, 50% 96%, 39% 99%, 23% 97%, 12% 100%, 1% 94%, 3% 71%, 0 48%, 2% 25%);
+  rotate: -3deg;
+  font: 700 clamp(1.625rem, 5.5vw, 2.2rem)/1.1 var(--hand);
+}
+
+.spread {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(1.5rem, 5vw, 2.25rem);
+}
+
+.paper {
+  position: relative;
+  border-radius: 4% 5% 7% 3% / 8% 5% 8% 4%;
+  background: var(--grain) var(--white);
+  box-shadow: 1px 3px 5px #573b2d29;
+}
+
+.calendar { padding: 1.25rem clamp(.8rem, 3vw, 1.5rem) 1rem; }
+.calendar table { width: 100%; table-layout: fixed; }
+.calendar caption { margin-bottom: .65rem; font-weight: 750; font-size: clamp(1.125rem, 3.2vw, 1.35rem); }
+.calendar th:first-child { color: #a34364; }
+.calendar td { height: 2rem; font-variant-numeric: tabular-nums; font-size: .95rem; }
+
+.eventDay {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  aspect-ratio: 1;
+  border: 1px solid #d685a8;
+  border-radius: 48% 53% 46% 51%;
+  background: #f8c4d8;
+  font-weight: 750;
+}
+
+.clip, .rays, .star {
+  position: absolute;
+  height: auto;
+  pointer-events: none;
+}
+
+.clip {
+  top: -1rem;
+  left: .7rem;
+  width: 1.6rem;
+  rotate: 9deg;
+  filter: hue-rotate(300deg);
+}
+
+.rays {
+  top: -.57rem;
+  right: -.56rem;
+  width: 1.05rem;
+  rotate: 60deg;
+}
+
+.details {
+  display: grid;
+  gap: clamp(.45rem, 1.4vw, .65rem);
+  padding: clamp(.85rem, 1.9vw, .9rem) clamp(.95rem, 2.7vw, 1.25rem) clamp(.75rem, 1.6vw, .8rem);
+  border-radius: 4% 4% 7% 3% / 8% 4% 9% 5%;
+  background: #faf3e5 url("/100days/event/ivory.webp");
+  box-shadow: 1px 2px 8px #74594b26;
+  color: #342724;
+  text-align: left;
+  font-size: clamp(.875rem, 2.22vw, 1rem);
+  line-height: 1.48;
+}
+
+.details p {
+  display: grid;
+  grid-template-columns: clamp(1.25rem, 3.7vw, 1.7rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.4rem, 1.2vw, .55rem);
+}
+
+.details time { font-weight: 700; }
+.icon { width: 100%; height: auto; }
+.star { top: -5%; right: -2%; width: 13%; }
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.45rem, 1.2vw, .55rem);
+  margin-top: clamp(.55rem, 1.7vw, .8rem);
+}
+
+.actions button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .25em;
+  min-height: clamp(2.25rem, 5.4vw, 2.5rem);
+  padding: .35rem .5rem;
+  border: 1px solid #ed7fa3;
+  border-radius: 99px;
+  background: #fff9f5bb;
+  color: #342724;
+  font-size: clamp(.8125rem, 1.9vw, .86rem);
+  font-weight: 700;
+}
+
+.actions b { color: #d75382; }
+
+.countdown {
+  min-height: 1.4em;
+  margin-top: clamp(1.65rem, 5vw, 2.25rem);
+  font: 700 clamp(1.25rem, 4.5vw, 1.6rem)/1.4 var(--hand);
+}
+
+.countdown strong { color: #9e365a; }
+
+.hundredDaysNote { margin-top: .4rem; font-size: .875rem; line-height: 1.55; }
+
+@media (max-width: 640px) {
+  .spread { width: min(100%, 24rem); margin-inline: auto; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .heading, .clip, .star, .rays {
+    animation: paper-click var(--duration) steps(1, end) var(--delay) infinite;
+  }
+
+  .heading { --duration: 7.7s; --delay: 1.4s; --tilt: 1.6deg; }
+  .clip { --duration: 6.2s; --delay: .7s; --tilt: -2deg; }
+  .star { --duration: 5.8s; --delay: 2.1s; --tilt: 3deg; }
+  .rays { --duration: 4.9s; --delay: 2.8s; --tilt: -4deg; }
+}
+
+@keyframes paper-click {
+  0%, 70%, 91%, 100% { transform: none; }
+  74%, 86% { transform: translateY(-1px) rotate(var(--tilt)); }
+  80% { transform: rotate(calc(-.65 * var(--tilt))); }
+}

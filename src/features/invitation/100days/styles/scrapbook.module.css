@@ -266,39 +266,6 @@
 
 .footerStickers .sticker:nth-child(even) { rotate: 13deg; }
 
-.eventSpread { --paper: #e3edf3; --check: #82b1d368; }
-.eventSpread .section { background: transparent; }
-.eventSpread .section::before { display: none; }
-.calendarPage {
-  position: relative;
-  width: min(100%, 25rem);
-  margin: 0 auto;
-  padding: 1.3rem clamp(.65rem, 4vw, 1.85rem) 1.15rem;
-  background: var(--grain) var(--white);
-  box-shadow: 2px 5px 9px #45596942;
-  rotate: -2deg;
-}
-
-.month { font: 700 2.15rem/1.05 var(--hand); }
-.calendarTable { width: 100%; margin-top: .6rem; table-layout: fixed; }
-.calendarTable th { font-size: .875rem; }
-.calendarTable td { height: 2.25rem; font: 700 1.28rem/1 var(--hand); }
-.calendarTable :is(th, td):first-child { color: #994861; }
-.eventDay { position: relative; display: inline-grid; place-items: center; width: 1.8rem; height: 1.65rem; }
-.eventDay::after { position: absolute; inset: -.16rem; border: 2.5px solid #c75076; border-radius: 45% 54% 48% 52%; content: ""; rotate: -17deg; }
-.calendarStar { position: absolute; width: 2.9rem; inset: auto -.35rem -.95rem auto; rotate: 15deg; }
-.eventDetails { margin-top: 1.25rem; font-weight: 600; }
-.countdownMemo {
-  width: min(100%, 22rem);
-  margin: 0 auto;
-  padding: .9rem .75rem;
-  background: var(--grain) var(--butter);
-  box-shadow: 1px 3px 4px #664d342b;
-  rotate: 2deg;
-}
-.countdownTitle { font: 700 1.65rem/1.15 var(--hand); }
-.countdownNumber { font: 700 3rem/.95 var(--hand); color: #93513e; }
-
 .timeline {
   --paper: #fbf0d8;
   background-image: var(--grain), linear-gradient(#aa91702e 1px, transparent 1px), linear-gradient(90deg, #aa91702e 1px, transparent 1px);

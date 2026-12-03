@@ -5,7 +5,7 @@ import styles from "../styles/main.module.css";
 
 const links = [
   ["#greeting", "초대의 말"],
-  ["#event", "행사 안내"],
+  ["#event", "행사 일시 및 장소"],
   ["#growth", "성장 기록"],
   ["#gallery", "사진첩"],
   ["#location", "오시는 길"],

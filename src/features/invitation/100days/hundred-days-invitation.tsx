@@ -1,7 +1,6 @@
 import { mainPreview } from "./data/main-preview";
 import { mockInvitation } from "./data/mock-data";
-import { CalendarSection } from "./sections/calendar";
-import { CountdownSection } from "./sections/countdown";
+import { EventSection } from "./sections/event";
 import { FooterSection } from "./sections/footer";
 import { GallerySection } from "./sections/gallery";
 import { GreetingSection } from "./sections/greeting";
@@ -19,10 +18,7 @@ export function HundredDaysInvitation() {
       <MainSection {...mainPreview} />
       <GreetingSection {...mockInvitation.greeting} />
       <ProfileSection {...mockInvitation.profile} />
-      <div id="event" className={`${styles.eventSpread} ${styles.gingham}`}>
-        <CalendarSection {...mockInvitation.calendar} venue={mockInvitation.location.venue} />
-        <CountdownSection {...mockInvitation.countdown} />
-      </div>
+      <EventSection {...mockInvitation.event} />
       <span id="growth" className={coverStyles.anchor} aria-hidden="true" />
       <GrowthTimelineSection {...mockInvitation.growthTimeline} />
       <span id="gallery" className={coverStyles.anchor} aria-hidden="true" />
