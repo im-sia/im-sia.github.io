@@ -73,8 +73,7 @@ export const mockInvitation: InvitationContent = {
   },
   share: {
     heading: "초대장 공유",
-    title: "아기 별이의 백일 초대장",
-    description: "별이의 첫 백일을 함께 축하해 주세요.",
+    message: "시아의 소중한 첫 백일,\n함께 축하해 주세요 ♡",
   },
   footer: {
     heading: "감사 인사",

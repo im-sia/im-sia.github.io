@@ -254,20 +254,6 @@
 
 .footerStickers .sticker:nth-child(even) { rotate: 13deg; }
 
-.paperButton {
-  padding: .48rem .75rem;
-  border: 1px dashed #886659;
-  background: var(--grain) var(--button-paper, var(--pink));
-  color: var(--ink);
-  font-weight: 700;
-  box-shadow: 1px 2px 0 #7a574b29;
-}
-
-.share { --paper: #fff0c4; }
-.share .heading { --heading-paper: var(--pink); margin-bottom: 1.15rem; }
-.shareSticker { margin: 0 auto .7rem; width: 4.3rem; rotate: -9deg; }
-.share .paperButton { margin-top: 1rem; }
-
 .footer { --paper: var(--green); }
 .footerTitle { font: 700 2.4rem/1 var(--hand); margin-bottom: .55rem; }
 .brand { margin-top: 1.2rem; font: 700 2rem/1 var(--hand); }

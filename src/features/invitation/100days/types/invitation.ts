@@ -47,8 +47,7 @@ export type InvitationContent = {
   };
   share: {
     heading: string;
-    title: string;
-    description: string;
+    message: string;
   };
   footer: {
     heading: string;
