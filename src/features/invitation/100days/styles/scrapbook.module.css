@@ -245,19 +245,6 @@
   text-underline-offset: .2em;
 }
 
-.footerStickers {
-  display: flex;
-  justify-content: center;
-  gap: .6rem;
-  margin-top: 1rem;
-}
-
-.footerStickers .sticker:nth-child(even) { rotate: 13deg; }
-
-.footer { --paper: var(--green); }
-.footerTitle { font: 700 2.4rem/1 var(--hand); margin-bottom: .55rem; }
-.brand { margin-top: 1.2rem; font: 700 2rem/1 var(--hand); }
-
 @media (min-width: 34rem) {
   .heroNote { margin-bottom: 1.1rem; }
 }

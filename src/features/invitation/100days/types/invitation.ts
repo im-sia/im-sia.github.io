@@ -52,6 +52,6 @@ export type InvitationContent = {
   footer: {
     heading: string;
     message: string;
-    brand: string;
+    signature: string;
   };
 };

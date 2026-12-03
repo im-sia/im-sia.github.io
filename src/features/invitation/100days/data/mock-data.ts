@@ -76,8 +76,8 @@ export const mockInvitation: InvitationContent = {
     message: "시아의 소중한 첫 백일,\n함께 축하해 주세요 ♡",
   },
   footer: {
-    heading: "감사 인사",
-    message: "별이의 성장을 함께 지켜봐 주셔서 감사합니다.",
-    brand: "I’m Sia",
+    heading: "감사합니다 ♡",
+    message: "시아의 첫 백일을\n함께 축하해 주셔서 감사합니다.\n\n보내주신 따뜻한 사랑만큼\n건강하고 행복하게 키우겠습니다.",
+    signature: "시아 엄마·아빠 드림",
   },
 };

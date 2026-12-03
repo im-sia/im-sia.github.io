@@ -1,17 +1,26 @@
+import Image from "next/image";
 import { Sticker } from "../components/sticker";
-import styles from "../styles/scrapbook.module.css";
+import styles from "../styles/footer.module.css";
+import scrapbook from "../styles/scrapbook.module.css";
 import type { InvitationContent } from "../types/invitation";
 
-export function FooterSection({ heading, message, brand }: InvitationContent["footer"]) {
+export function FooterSection({ heading, message, signature }: InvitationContent["footer"]) {
   return (
-    <footer id="footer" className={`${styles.section} ${styles.footer}`}>
-      <h2 className={styles.footerTitle}>{heading}</h2>
-      <p className="whitespace-pre-line">{message}</p>
-      <div className={styles.footerStickers}>
-        <Sticker name="heart" />
-        <Sticker name="flower" />
+    <footer id="footer" className={`${scrapbook.section} ${styles.footer}`} aria-labelledby="footer-heading">
+      <h2 id="footer-heading" className={`${scrapbook.heading} ${styles.heading}`}>{heading}</h2>
+      <div className={styles.letter}>
+        {message.split("\n\n").map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        <p className={styles.signature}>{signature}</p>
       </div>
-      <p lang="en" className={styles.brand}>{brand}</p>
+
+      <Sticker name="heart" className={styles.heart} />
+      <Image className={styles.flower} src="/100days/stickers/flower-blue-sticker.svg" width={72} height={72} alt="" />
+      <Sticker name="star" className={styles.sparkle} />
+
+      <div className={styles.credits} lang="en">
+        <p>Made with love by <a href="https://arkd3x.github.io/" target="_blank" rel="noopener noreferrer">@arkd3x</a></p>
+        <p>© 2026 ARKD3X. All rights reserved.</p>
+      </div>
     </footer>
   );
 }
