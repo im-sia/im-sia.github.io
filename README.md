@@ -51,7 +51,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory out
 
 ### 공개 산출물 범위
 
-`scripts/prepare-pages.mjs`는 배포할 `out/`에서 `public/code/`에 해당하는 시안과 미사용 원본 PNG 6개를 제외합니다. 인사말·아기 소개 SVG에 포함된 JPEG에서 EXIF, XMP, IPTC 및 코멘트 구간을 제거하면서 이미지 픽셀과 색상 프로필을 보존합니다. 작업 대상은 빌드 결과이며 `public/` 원본은 보존됩니다. 저장소 루트의 `share-thumbnail-source.jpg`도 Pages 산출물에는 포함되지 않습니다. 저장소 자체가 공개라면 Git에 남은 파일과 이력은 별도로 열람될 수 있습니다.
+`scripts/prepare-pages.mjs`는 배포할 `out/`에서 이전 `code/`와 현재 `100days/code/` 시안 경로, 미사용 원본 PNG 6개와 미사용 스티커 SVG 4개를 제외하고 잔존 여부를 확인합니다. 인사말·아기 소개 SVG에 포함된 JPEG에서 EXIF, XMP, IPTC 및 코멘트 구간을 제거하면서 이미지 픽셀과 색상 프로필을 보존합니다. 작업 대상은 빌드 결과이며 `public/` 원본은 보존됩니다. 저장소 루트의 `share-thumbnail-source.jpg`도 Pages 산출물에는 포함되지 않습니다. 저장소 자체가 공개라면 Git에 남은 파일과 이력은 별도로 열람될 수 있습니다.
 
 초대장에 표시되는 시아 사진과 안내 문구는 공개 산출물에 포함됩니다. 성장 기록의 원래 메인 화면은 소스로 보존하고 별도 공개 경로는 만들지 않았습니다. 첫돌 경로는 기존 상태로 유지됩니다.
 

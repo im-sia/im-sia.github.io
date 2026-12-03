@@ -1,4 +1,4 @@
-import { access, readFile, rm, writeFile } from "node:fs/promises";
+import { access, lstat, readFile, rm, writeFile } from "node:fs/promises";
 
 const out = new URL("../out/", import.meta.url);
 const required = [
@@ -54,13 +54,27 @@ for (const filename of ["greeting-polaroid.svg", "profile-polaroid.svg"]) {
 const excluded = [
   ".DS_Store",
   "code",
+  "100days/code",
   "100days/images/baby.png",
   "100days/stickers/accent-lines.png",
   "100days/stickers/bear.png",
   "100days/stickers/crown.png",
   "100days/stickers/flower-blue.png",
   "100days/stickers/flower-pink.png",
+  "100days/stickers/bear.svg",
+  "100days/stickers/crown.svg",
+  "100days/stickers/dino.svg",
+  "100days/stickers/rabbit.svg",
 ];
 
 await Promise.all(excluded.map((path) => rm(new URL(path, out), { recursive: true, force: true })));
+await Promise.all(excluded.map(async (path) => {
+  try {
+    await lstat(new URL(path, out));
+  } catch (error) {
+    if (error.code === "ENOENT") return;
+    throw error;
+  }
+  throw new Error(`Excluded path is still present in out/: ${path}`);
+}));
 console.log("Verified static routes and assets. Prepared out/ for GitHub Pages.");
