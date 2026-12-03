@@ -1,5 +1,7 @@
 import type { InvitationContent } from "../types/invitation";
 
+const hundredDaysDate = "2026-12-23";
+
 export const mockInvitation: InvitationContent = {
   main: {
     title: "아기 별이의 100일",
@@ -30,45 +32,41 @@ export const mockInvitation: InvitationContent = {
     heading: "성장 기록",
     milestones: [
       {
-        date: "2030-03-06",
         label: "태어나기 전",
-        title: "처음 만날 날을 기다리며",
-        description: "설레는 마음으로 첫 만남을 기다렸어요.",
-        image: { alt: "첫 만남 전 사진 자리" },
+        title: "널 기다리던 날들",
+        description: "설레는 마음으로 시아를 기다렸어요.",
+        image: { alt: "태어나기 전 사진 자리" },
       },
       {
-        date: "2030-03-07",
-        label: "D+0",
-        title: "세상에 온 날",
-        description: "처음 만난 날의 작은 손과 발.",
-        image: { alt: "세상에 온 날 사진 자리" },
+        label: "태어난 날",
+        title: "처음 만난 날",
+        description: "엄마 아빠에게 찾아온 작은 기적!",
+        image: { alt: "태어난 날 사진 자리" },
       },
       {
-        date: "2030-04-06",
-        label: "D+30",
-        title: "첫 눈맞춤",
-        description: "가까이 다가온 얼굴을 한참 바라보았어요.",
-        image: { alt: "첫 눈맞춤 사진 자리" },
+        label: "집에 온 날",
+        title: "우리 집에 온 날",
+        description: "엄마 아빠와 함께하는 일상이 시작됐어요.",
+        image: { alt: "집에 온 날 사진 자리" },
       },
       {
-        date: "2030-05-06",
-        label: "D+60",
-        title: "처음 옹알이한 날",
-        description: "작은 목소리로 말을 걸었어요.",
-        image: { alt: "옹알이 사진 자리" },
+        label: "50일",
+        title: "어느새 50일",
+        description: "하루하루 더 사랑스러워지는 중이에요.",
+        image: { alt: "50일 사진 자리" },
       },
       {
-        date: "2030-06-15",
-        label: "D+100",
-        title: "함께 맞는 백일",
-        description: "하루하루 모여 어느덧 백일이 되었어요.",
-        image: { alt: "백일 기념 사진 자리" },
+        date: hundredDaysDate,
+        label: "100일",
+        title: "우리 시아의 첫 백일",
+        description: "건강하게 자라줘서 고마워. 사랑해 ♡",
+        image: { alt: "100일 사진 자리" },
       },
     ],
   },
   event: {
     eventDate: "2026-12-20",
-    hundredDaysDate: "2026-12-23",
+    hundredDaysDate,
   },
   gift: {
     heading: "마음 전하실 곳",

@@ -1,25 +1,29 @@
 import { Polaroid } from "../components/polaroid";
 import { Sticker } from "../components/sticker";
-import styles from "../styles/scrapbook.module.css";
+import styles from "../styles/growth-timeline.module.css";
+import scrapbook from "../styles/scrapbook.module.css";
 import type { InvitationContent } from "../types/invitation";
 
 export function GrowthTimelineSection({ heading, milestones }: InvitationContent["growthTimeline"]) {
   return (
-    <section id="growth" className={`${styles.section} ${styles.timeline}`}>
-      <h2 className={styles.heading}>{heading}</h2>
-      <ol className={styles.timelineList}>
+    <section id="growth" className={`${scrapbook.section} ${styles.timeline}`} aria-labelledby="growth-heading">
+      <h2 id="growth-heading" className={`${scrapbook.heading} ${styles.heading}`}>{heading}</h2>
+      <ol className={styles.list}>
         {milestones.map(({ date, label, title, description, image }) => (
-          <li key={`${date}-${title}`}>
-            <Polaroid image={image ?? { alt: "성장 기록 사진 자리" }}>
-              <time dateTime={date} className={styles.milestoneLabel}>{label}</time>
-              <h3 className={styles.milestoneTitle}>{title}</h3>
-              <p className={styles.milestoneDescription}>{description}</p>
+          <li key={label}>
+            <Polaroid className={styles.card} image={image ?? { alt: `${label} 사진 자리` }}>
+              {date
+                ? <time className={styles.label} dateTime={date}>{label}</time>
+                : <span className={styles.label}>{label}</span>}
+              <h3 className={styles.title}>{title}</h3>
+              <p className={styles.description}>{description}</p>
             </Polaroid>
           </li>
         ))}
       </ol>
-      <Sticker name="dino" className={styles.timelineDino} />
-      <Sticker name="flower" className={styles.timelineFlower} />
+      <Sticker name="flower" className={styles.flower} />
+      <Sticker name="star" className={styles.star} />
+      <Sticker name="heart" className={styles.heart} />
     </section>
   );
 }

@@ -4,7 +4,7 @@ export type InvitationImage = {
 };
 
 export type GrowthMilestone = {
-  date: string;
+  date?: string;
   label: string;
   title: string;
   description: string;

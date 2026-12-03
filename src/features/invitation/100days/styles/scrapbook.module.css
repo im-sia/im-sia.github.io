@@ -254,35 +254,6 @@
 
 .footerStickers .sticker:nth-child(even) { rotate: 13deg; }
 
-.timeline {
-  --paper: #fbf0d8;
-  background-image: var(--grain), linear-gradient(#aa91702e 1px, transparent 1px), linear-gradient(90deg, #aa91702e 1px, transparent 1px);
-  background-size: auto, 19px 19px, 19px 19px;
-}
-
-.timelineList {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1.55rem, 6vw, 2.75rem) clamp(.7rem, 3.5vw, 1.55rem);
-  max-width: 34rem;
-  margin: 2.3rem auto 0;
-}
-
-.timelineList { position: relative; }
-.timelineList::before { position: absolute; inset: 4% 9% 7%; border: 3px dashed #a1816db8; border-radius: 49%; content: ""; rotate: -11deg; }
-.timelineList > li:nth-child(even) { --tilt: 4deg; --tape: #a6cbe7c9; margin-top: .65rem; }
-.timelineList > li:nth-child(even) {
-  --photo-light: #e1edf6;
-  --photo-dark: #bed6e8;
-}
-.timelineList > li:nth-child(3n) { --tilt: -2deg; --tape: #edabc7ca; --photo-light: #fae5eb; --photo-dark: #efc3d3; }
-.timelineList > li:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - .5rem); justify-self: center; }
-.milestoneLabel { display: block; margin-top: .45rem; color: #994861; font: 700 1.7rem/1 var(--hand); }
-.milestoneTitle { font: 700 clamp(1.23rem, 4.65vw, 1.75rem)/1.15 var(--hand); }
-.milestoneDescription { margin: .25rem .1rem 0; font-size: .875rem; line-height: 1.5; }
-.timelineDino { position: absolute; right: 9%; bottom: 2rem; width: clamp(2.8rem, 9vw, 4.5rem); rotate: 11deg; }
-.timelineFlower { position: absolute; left: 8%; bottom: 3.5rem; width: clamp(2.6rem, 8vw, 4rem); rotate: -17deg; }
-
 .paperButton {
   padding: .48rem .75rem;
   border: 1px dashed #886659;
@@ -302,8 +273,6 @@
 .brand { margin-top: 1.2rem; font: 700 2rem/1 var(--hand); }
 
 @media (min-width: 34rem) {
-  .timelineList { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .timelineList > li:last-child:nth-child(odd) { width: auto; grid-column: auto; justify-self: stretch; }
   .heroNote { margin-bottom: 1.1rem; }
 }
 
