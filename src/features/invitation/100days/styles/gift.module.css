@@ -2,3 +2,27 @@
   --paper: var(--cream);
   --heading-paper: var(--pink);
 }
+
+.gift .heading { margin-bottom: var(--title-gap); }
+
+.message {
+  position: relative;
+  width: fit-content;
+  margin-inline: auto;
+  font-size: var(--body-font-size);
+  line-height: var(--body-line-height);
+  white-space: pre-line;
+}
+
+.gift .heart {
+  position: absolute;
+  inset: -.65rem -1.75rem auto auto;
+  width: 1.5rem;
+  rotate: 13deg;
+}
+
+.note {
+  margin-top: var(--paragraph-gap);
+  font-size: var(--caption-font-size);
+  line-height: var(--caption-line-height);
+}

@@ -70,6 +70,7 @@ export const mockInvitation: InvitationContent = {
   },
   gift: {
     heading: "마음 전하실 곳",
+    message: "시아가 무럭무럭\n건강하게 자라길 바라는\n마음만큼 부탁드립니다~~~ ♡",
   },
   share: {
     heading: "초대장 공유",

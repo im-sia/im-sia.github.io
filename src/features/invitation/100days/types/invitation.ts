@@ -44,6 +44,7 @@ export type InvitationContent = {
   };
   gift: {
     heading: string;
+    message: string;
   };
   share: {
     heading: string;
