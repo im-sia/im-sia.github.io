@@ -35,10 +35,6 @@ export type InvitationContent = {
     heading: string;
     milestones: GrowthMilestone[];
   };
-  gallery: {
-    heading: string;
-    images: InvitationImage[];
-  };
   event: {
     eventDate: string;
     hundredDaysDate: string;
@@ -46,12 +42,8 @@ export type InvitationContent = {
     venue?: string;
     address?: string;
   };
-  location: {
+  gift: {
     heading: string;
-    venue: string;
-    address: string;
-    transport: string;
-    parking: string;
   };
   share: {
     heading: string;

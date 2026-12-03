@@ -2,10 +2,9 @@ import { mainPreview } from "./data/main-preview";
 import { mockInvitation } from "./data/mock-data";
 import { EventSection } from "./sections/event";
 import { FooterSection } from "./sections/footer";
-import { GallerySection } from "./sections/gallery";
+import { GiftSection } from "./sections/gift";
 import { GreetingSection } from "./sections/greeting";
 import { GrowthTimelineSection } from "./sections/growth-timeline";
-import { LocationSection } from "./sections/location";
 import { MainSection } from "./sections/main";
 import { ProfileSection } from "./sections/profile";
 import { ShareSection } from "./sections/share";
@@ -19,13 +18,8 @@ export function HundredDaysInvitation() {
       <GreetingSection {...mockInvitation.greeting} />
       <ProfileSection {...mockInvitation.profile} />
       <EventSection {...mockInvitation.event} />
-      <span id="growth" className={coverStyles.anchor} aria-hidden="true" />
       <GrowthTimelineSection {...mockInvitation.growthTimeline} />
-      <span id="gallery" className={coverStyles.anchor} aria-hidden="true" />
-      <GallerySection {...mockInvitation.gallery} />
-      <span id="location" className={coverStyles.anchor} aria-hidden="true" />
-      <LocationSection {...mockInvitation.location} />
-      <span id="share" className={coverStyles.anchor} aria-hidden="true" />
+      <GiftSection {...mockInvitation.gift} />
       <ShareSection {...mockInvitation.share} />
       <FooterSection {...mockInvitation.footer} />
     </main>

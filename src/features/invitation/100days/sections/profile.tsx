@@ -5,7 +5,7 @@ import type { InvitationContent } from "../types/invitation";
 
 export function ProfileSection({ heading, name, description, image }: InvitationContent["profile"]) {
   return (
-    <section className={styles.profile} aria-labelledby="profile-heading">
+    <section id="profile" className={styles.profile} aria-labelledby="profile-heading">
       <div className={styles.spread}>
         {image.src && (
           <figure className={styles.polaroid}>

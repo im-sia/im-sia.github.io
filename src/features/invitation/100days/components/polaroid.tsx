@@ -8,14 +8,12 @@ type PolaroidProps = {
   image: InvitationImage;
   placeholder?: StickerName;
   className?: string;
-  clipped?: boolean;
   children?: ReactNode;
 };
 
-export function Polaroid({ image, placeholder, className = "", clipped, children }: PolaroidProps) {
+export function Polaroid({ image, placeholder, className = "", children }: PolaroidProps) {
   return (
     <div className={`${styles.polaroid} ${className}`}>
-      {clipped && <span className={styles.clip} aria-hidden="true" />}
       <InvitationPhoto {...image} placeholder={placeholder} />
       {children}
     </div>

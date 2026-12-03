@@ -5,7 +5,7 @@ import type { InvitationContent } from "../types/invitation";
 
 export function GrowthTimelineSection({ heading, milestones }: InvitationContent["growthTimeline"]) {
   return (
-    <section className={`${styles.section} ${styles.timeline}`}>
+    <section id="growth" className={`${styles.section} ${styles.timeline}`}>
       <h2 className={styles.heading}>{heading}</h2>
       <ol className={styles.timelineList}>
         {milestones.map(({ date, label, title, description, image }) => (

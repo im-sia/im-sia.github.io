@@ -4,12 +4,14 @@ import { useEffect, useRef, useState } from "react";
 import styles from "../styles/main.module.css";
 
 const links = [
-  ["#greeting", "초대의 말"],
+  ["#cover", "메인 표지"],
+  ["#greeting", "초대합니다"],
+  ["#profile", "아기 소개"],
   ["#event", "행사 일시 및 장소"],
   ["#growth", "성장 기록"],
-  ["#gallery", "사진첩"],
-  ["#location", "오시는 길"],
+  ["#gift", "마음 전하실 곳"],
   ["#share", "초대장 공유"],
+  ["#footer", "감사 인사"],
 ];
 
 export function MainMenu() {

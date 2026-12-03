@@ -182,7 +182,6 @@ main.host { margin-block-start: 0; }
   82% { transform: rotate(-2deg); }
 }
 
-.anchor { display: block; }
 
 @media (prefers-reduced-motion: no-preference) {
   html:has(main.host) { scroll-behavior: smooth; }

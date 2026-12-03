@@ -4,7 +4,7 @@ import type { InvitationContent } from "../types/invitation";
 
 export function FooterSection({ heading, message, brand }: InvitationContent["footer"]) {
   return (
-    <footer className={`${styles.section} ${styles.footer}`}>
+    <footer id="footer" className={`${styles.section} ${styles.footer}`}>
       <h2 className={styles.footerTitle}>{heading}</h2>
       <p className="whitespace-pre-line">{message}</p>
       <div className={styles.footerStickers}>

@@ -4,7 +4,7 @@ import type { InvitationContent } from "../types/invitation";
 
 export function ShareSection({ heading, title, description }: InvitationContent["share"]) {
   return (
-    <section className={`${styles.section} ${styles.share}`}>
+    <section id="share" className={`${styles.section} ${styles.share}`}>
       <Sticker name="envelope" className={styles.shareSticker} />
       <h2 className={styles.heading}>{heading}</h2>
       <p className="font-semibold">{title}</p>

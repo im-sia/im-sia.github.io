@@ -3,7 +3,7 @@ import styles from "../styles/scrapbook.module.css";
 
 export type StickerName =
   | "bear" | "rabbit" | "heart" | "flower" | "star" | "crown" | "cake"
-  | "camera" | "car" | "dino" | "envelope" | "pin" | "tree";
+  | "camera" | "dino" | "envelope";
 
 export function Sticker({ name, className = "" }: { name: StickerName; className?: string }) {
   return (

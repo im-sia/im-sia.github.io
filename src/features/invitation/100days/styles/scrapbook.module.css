@@ -118,18 +118,6 @@
   clip-path: polygon(0 0, 100% 5%, 97% 25%, 100% 52%, 97% 75%, 100% 100%, 0 96%, 3% 72%, 0 45%, 3% 24%);
 }
 
-.clip {
-  position: absolute;
-  z-index: 2;
-  inset: -.8rem .75rem auto auto;
-  width: .95rem;
-  height: 2rem;
-  border: 2px solid #84614d;
-  border-radius: 60% 55% 55% 60%;
-  rotate: 20deg;
-  pointer-events: none;
-}
-
 .clip::after {
   position: absolute;
   inset: .2rem .13rem .2rem .12rem;
@@ -272,7 +260,7 @@
   background-size: auto, 19px 19px, 19px 19px;
 }
 
-.timelineList, .galleryList {
+.timelineList {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1.55rem, 6vw, 2.75rem) clamp(.7rem, 3.5vw, 1.55rem);
@@ -282,12 +270,12 @@
 
 .timelineList { position: relative; }
 .timelineList::before { position: absolute; inset: 4% 9% 7%; border: 3px dashed #a1816db8; border-radius: 49%; content: ""; rotate: -11deg; }
-.timelineList > li:nth-child(even), .galleryList > li:nth-child(even) { --tilt: 4deg; --tape: #a6cbe7c9; margin-top: .65rem; }
-.timelineList > li:nth-child(even), .galleryList > li:nth-child(even) {
+.timelineList > li:nth-child(even) { --tilt: 4deg; --tape: #a6cbe7c9; margin-top: .65rem; }
+.timelineList > li:nth-child(even) {
   --photo-light: #e1edf6;
   --photo-dark: #bed6e8;
 }
-.timelineList > li:nth-child(3n), .galleryList > li:nth-child(3n) { --tilt: -2deg; --tape: #edabc7ca; --photo-light: #fae5eb; --photo-dark: #efc3d3; }
+.timelineList > li:nth-child(3n) { --tilt: -2deg; --tape: #edabc7ca; --photo-light: #fae5eb; --photo-dark: #efc3d3; }
 .timelineList > li:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - .5rem); justify-self: center; }
 .milestoneLabel { display: block; margin-top: .45rem; color: #994861; font: 700 1.7rem/1 var(--hand); }
 .milestoneTitle { font: 700 clamp(1.23rem, 4.65vw, 1.75rem)/1.15 var(--hand); }
@@ -295,50 +283,6 @@
 .timelineDino { position: absolute; right: 9%; bottom: 2rem; width: clamp(2.8rem, 9vw, 4.5rem); rotate: 11deg; }
 .timelineFlower { position: absolute; left: 8%; bottom: 3.5rem; width: clamp(2.6rem, 8vw, 4rem); rotate: -17deg; }
 
-.gallery { --paper: #f8d6e1; }
-.galleryPatch {
-  position: absolute;
-  z-index: -1;
-  inset: 30% -6% 11% 7%;
-  --paper: #fae2ea;
-  --check: #da87a447;
-  rotate: -9deg;
-  clip-path: var(--edge);
-}
-.galleryList { max-width: 28rem; }
-.galleryNavigation { position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem .7rem; margin-top: 1.4rem; }
-.galleryArrow { min-width: 2.6rem; color: var(--ink); background: var(--white); border: 1px dashed #a97784; border-radius: 44%; font: 700 1.6rem/1.4 var(--hand); }
-.galleryDots { display: inline-flex; gap: .3rem; }
-.galleryDot { width: .58rem; height: .58rem; border: 1px solid #97516a; border-radius: 50%; }
-.galleryDot:first-child { background: #97516a; }
-.galleryStatus { flex-basis: 100%; font-size: .875rem; }
-
-.location { --paper: #eef1e1; --heading-paper: var(--blue); }
-.mapPaper {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  place-items: center;
-  align-content: center;
-  gap: .2rem;
-  min-height: 11rem;
-  max-width: 27rem;
-  margin: 0 auto 1.4rem;
-  padding: 1rem 2rem;
-  background: var(--grain), linear-gradient(90deg, #b08e6533 1px, transparent 1px), linear-gradient(#b08e6533 1px, transparent 1px) var(--white);
-  background-size: auto, 21px 21px, 21px 21px;
-  border: .5rem solid var(--white);
-  box-shadow: 1px 4px 9px #573b2d36;
-  rotate: -2deg;
-}
-.mapPaper p { background: var(--white); padding-inline: .45rem; }
-.mapTree { position: absolute; inset: auto .45rem .25rem auto; width: 2.65rem; }
-.mapCar { position: absolute; inset: auto auto .35rem .45rem; width: 2.75rem; }
-.venue { font: 700 2rem/1.1 var(--hand); }
-.directions { max-width: 24rem; margin: 1rem auto; }
-.directions > div { display: grid; grid-template-columns: 3.1rem minmax(0, 1fr); gap: .5rem; margin-bottom: .35rem; text-align: left; }
-.directions dt { font-weight: 700; }
-.inactiveActions { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; }
 .paperButton {
   padding: .48rem .75rem;
   border: 1px dashed #886659;
@@ -347,7 +291,6 @@
   font-weight: 700;
   box-shadow: 1px 2px 0 #7a574b29;
 }
-.inactiveActions .paperButton:last-child { --button-paper: var(--blue); }
 
 .share { --paper: #fff0c4; }
 .share .heading { --heading-paper: var(--pink); margin-bottom: 1.15rem; }

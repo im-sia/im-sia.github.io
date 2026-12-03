@@ -66,20 +66,12 @@ export const mockInvitation: InvitationContent = {
       },
     ],
   },
-  gallery: {
-    heading: "사진첩",
-    images: [{ alt: "낮잠 사진 자리" }, { alt: "장난감 놀이 사진 자리" }],
-  },
   event: {
     eventDate: "2026-12-20",
     hundredDaysDate: "2026-12-23",
   },
-  location: {
-    heading: "오시는 길",
-    venue: "추후 안내",
-    address: "추후 안내",
-    transport: "추후 안내",
-    parking: "추후 안내",
+  gift: {
+    heading: "마음 전하실 곳",
   },
   share: {
     heading: "초대장 공유",
